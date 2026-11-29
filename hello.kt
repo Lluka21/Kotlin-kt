@@ -69,8 +69,6 @@ class NotificationManager(
 }
 //
 
-
-
 // Interface Segregaton Principle Soluton
 interface Workable {
     fun work()
