@@ -16,7 +16,6 @@ fun main() {
     val result = names.filterNotNull()
     println(result)
  //    
-
   val result = calculate(10,5) {x,y -> x+ y}
     println(result)
 
