@@ -24,7 +24,6 @@ fun main() {
  println(10.isEven())
 }
 
-
 fun Int.isEven(): Boolean {
     if(this % 2 == 0) {
         return true
