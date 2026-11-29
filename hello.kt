@@ -43,7 +43,6 @@ fun calculate(
 ): Int {
     return operation(a, b)
 }
-
 // DIP  
 interface MessageService {
     fun send(message: String)
