@@ -3,7 +3,7 @@ package org.example
 import kotlin.math.absoluteValue
 
 fun main() {
-// Smart Casti
+// Smart Casting
        fun printlength(value: String?) {
         if(value != null) {
             println(value.length)
