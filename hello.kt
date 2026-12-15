@@ -2,4 +2,4 @@ fun main( ) {
 }
 
 
-class User():Serial
+class User():Serializable
